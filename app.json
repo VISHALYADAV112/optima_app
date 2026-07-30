@@ -1,16 +1,18 @@
 {
   "expo": {
-    "name": "optima_app",
-    "slug": "optima_app",
+    "name": "Optima Life Science",
+    "slug": "app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "optimaapp",
     "userInterfaceStyle": "automatic",
     "ios": {
+      "bundleIdentifier": "com.yourapp.optimaapp",
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.yourapp.optimaapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -28,15 +30,27 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#F6F9F7",
+          "image": "./assets/images/optima/product-optibetain.png",
+          "imageWidth": 180,
+          "dark": {
+            "backgroundColor": "#0F1D1C",
+            "image": "./assets/images/optima/product-optibetain.png"
+          }
         }
-      ]
+      ],
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9d7bb842-4d13-47ab-862f-6fb750f31034"
+      }
+    },
+    "owner": "vishalyadav108s-team"
   }
 }
